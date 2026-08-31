@@ -626,9 +626,9 @@ void pretty_print_resize(struct tb_event *ev)
 
 int counter = 0;
 
-void  pretty_print_mouse(struct tb_event *ev) {
+void pretty_print_mouse(struct tb_event *ev) {
     printf_tb(3, 19, TB_WHITE, TB_DEFAULT, "Mouse event: %d x %d", ev->x, ev->y);
-    char *btn = "";
+    const char *btn = "";
     switch (ev->key) {
     case TB_KEY_MOUSE_LEFT:
         btn = "MouseLeft: %d";
