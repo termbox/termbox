@@ -94,7 +94,7 @@ void reallocBackBuffer(int w, int h) {
     bbh = h;
     if (backbuf)
         free(backbuf);
-    backbuf = calloc(sizeof(struct tb_cell), w*h);
+    backbuf = calloc(w*h, sizeof(struct tb_cell));
 }
 
 int main(int argv, char **argc) {
